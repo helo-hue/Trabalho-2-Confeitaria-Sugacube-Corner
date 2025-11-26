@@ -1,0 +1,582 @@
+
+.navbar-custom {
+    background-color: #ffe4e7;
+    padding: 12px 0;
+    box-shadow: 0 3px 5px rgba(0,0,0,0.1);
+}
+
+.logo-nav {
+    height: 70px;
+}
+.logo-nav2 {
+    height: 10px;   
+}
+.custom-link {
+    color: white !important;
+    font-weight: bold;
+    margin-left: 15px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.custom-link:hover {
+    background: #ffe4e7;
+    padding: 7px 12px;
+    border-radius: 10px;
+}
+
+
+
+.btn-login {
+    background: white;
+    color: #b30059 !important;
+    font-weight: bold;
+    margin-left: 20px;
+    border-radius: 12px;
+    padding: 8px 16px;
+    transition: 0.3s;
+}
+.btn-inicio {
+    background: white;
+    color: #b30059 !important;
+    font-weight: bold;
+    margin-left: 20px;
+    border-radius: 12px;
+    padding: 8px 16px;
+    transition: 0.3s;
+}
+.btn-sabores {
+    background: white;
+    color: #b30059 !important;
+    font-weight: bold;
+    margin-left: 20px;
+    border-radius: 12px;
+    padding: 8px 16px;
+    transition: 0.3s;
+}
+.btn-pedidos {
+    background: white;
+    color: #b30059 !important;
+    font-weight: bold;
+    margin-left: 20px;
+    border-radius: 12px;
+    padding: 8px 16px;
+    transition: 0.3s;
+}
+.btn-contato {
+    background: white;
+    color: #b30059 !important;
+    font-weight: bold;
+    margin-left: 20px;
+    border-radius: 12px;
+    padding: 8px 16px;
+    transition: 0.3s;
+}
+
+.btn-login:hover {
+    background: white;
+    color: #b30059 !important;
+    font-weight: bold;
+    margin-left: 20px;
+    border-radius: 12px;
+    padding: 8px 16px;
+    transition: 0.3s;
+}
+
+
+
+.header-titulo {
+    text-align: center;
+    padding: 10px;
+}
+
+
+
+.custom-toggler {
+    border-color: white;
+}
+
+.navbar-toggler-icon {
+    filter: brightness(0.2);
+}
+
+body {
+    background: #FFFFFF; 
+    font-family: 'Nunito', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Container */
+.container-admin {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding-top: 30px;
+}
+
+/* ====== Títulos ====== */
+.titulo-admin {
+    text-align: center;
+    color: #E36A92; 
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.bem-vindo {
+    text-align: center;
+    color: #000000; 
+    margin-bottom: 30px;
+}
+
+/* ====== Cards ====== */
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.card {
+    background: #FFE6EF; 
+    padding: 25px;
+    border-radius: 22px;
+    text-align: center;
+    border: 2px solid #FFB7CF; 
+    box-shadow: 0 4px 12px rgba(227, 106, 146, 0.15);
+}
+
+.card h3 {
+    color: #E36A92;
+    margin-bottom: 8px;
+}
+
+.card p {
+    color: #000000;
+    margin-bottom: 20px;
+}
+
+.btn-card {
+    display: inline-block;
+    padding: 10px 18px;
+    background: #E36A92;
+    color: #FFFFFF;
+    text-decoration: none;
+    border-radius: 14px;
+    transition: 0.3s;
+}
+
+.btn-card:hover {
+    background: #D85C85;
+}
+
+/* ====== Tabelas ====== */
+.titulo-tabela {
+    color: #ca9c7d;
+    margin-top: 20px;
+}
+
+.tabela {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    background: #f8dfcf;
+    border-radius: 16px;
+    overflow: hidden;
+     border: 2px solid #FFB7CF;
+}
+/* Linhas da tabela alternadas */
+.tabela tbody tr:nth-child(odd) {
+    background-color: #fae8e3; 
+}
+
+.tabela tbody tr:nth-child(even) {
+    background-color: rgb(252, 233, 243); 
+}
+
+
+.tabela th {
+    background: #FFB7CF;
+    color: #FFFFFF;
+    padding: 12px;
+    font-weight: bold;
+}
+
+.tabela td {
+    padding: 10px;
+    border-bottom: 1px solid #FFE6EF;
+    color: #d63384;
+}
+
+/* ====== Botões ====== */
+.btn-entregar {
+    padding: 6px 12px;
+    background: #d63384;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-entregar:hover {
+    background: #D85C85;
+}
+
+.btn-listar {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #FFB7CF;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-listar:hover {
+    background: #F58FB5;
+}
+
+
+.badge-entregue {
+    color: #fff;
+    background: #E36A92;
+    padding: 6px 12px;
+    border-radius: 12px;
+}
+.header-conteudo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 0;
+}
+
+
+.header-titulo-texto {
+    font-size: 28px;
+    font-weight: 700;
+    color: #E36A92;
+    margin: 0;
+}
+
+.topo-logo-centralizado {
+    display: flex;
+    flex-direction: column;
+    align-items: center;   
+    justify-content: center; 
+    margin-bottom: 30px;
+}
+
+.logo-confeitaria {
+    height: 200px; 
+    margin-bottom: 10px; 
+}
+
+.nome-confeitaria {
+    font-size: 48px;
+    font-weight: bold;
+    color: #b30059; 
+    margin: 0;
+    text-align: center;
+}
+.nome-navbar {
+    font-size: 20px;
+    font-weight: bold;
+    color: #b30059; 
+}
+.footer-admin {
+    background-color: #ffe4e7; 
+    padding: 15px 0;
+    margin-top: 30px;
+    border-top: 1px solid #d63384;
+    color: #333;
+    font-size: 14px;
+}
+.footer-admin p {
+    margin: 0;
+}
+/* Formulário Premium Pedidos  */
+.form-pedido-premium {
+    max-width: 700px;
+    margin: 0 auto 50px;
+    background-color: #fff0f5;
+    padding: 40px 30px;
+    border-radius: 15px;
+    box-shadow: 0 6px 12px #d63384;
+}
+
+.titulo-formulario {
+    text-align: center;
+    font-size: 32px;
+    color: #d63384;
+    margin-bottom: 30px;
+    font-weight: bold;
+}
+
+.campo-card {
+    background-color: #ffe4e7;
+    border-radius: 10px;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 5px #d63384;
+}
+
+.campo-card label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #555;
+}
+
+.input-texto, .input-select {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #d63384;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.input-texto:disabled {
+    background-color: #ffe4e7;
+    color: #333;
+}
+
+.botoes-form {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.btn-salvar, .btn-voltar {
+    display: inline-block;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    margin: 0 10px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-salvar {
+    background-color: #d63384;
+    color: #fff;
+}
+
+.btn-salvar:hover {
+    background-color: #b0266d;
+}
+
+.btn-voltar {
+    background-color: #ccc;
+    color: #333;
+}
+
+.btn-voltar:hover {
+    background-color: #aaa;
+}
+
+/* 
+   Formulário de Pedidos
+ */
+
+h3.titulo-formulario {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 28px;
+    color: #d63384; 
+}
+
+.form-pedido-premium {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 25px;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    background-color: #fff4f8;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    font-family: Arial, sans-serif;
+}
+
+.campo-card {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.campo-card label {
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #6c4f6d;
+}
+
+.input-texto, .input-select {
+    padding: 10px;
+    border: 1px solid #d8bfd8;
+    border-radius: 8px;
+    font-size: 16px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.input-texto:focus, .input-select:focus {
+    border-color: #d63384;
+    outline: none;
+    box-shadow: 0 0 5px rgba(214,51,132,0.4);
+}
+
+
+.botoes-form {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+}
+
+.btn-salvar, .btn-voltar {
+    padding: 12px 25px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    color: #fff;
+}
+
+.btn-salvar {
+    background-color: #d63384;
+}
+
+.btn-salvar:hover {
+    background-color: #a82d69;
+}
+
+.btn-voltar {
+    background-color: #6c757d;
+}
+
+.btn-voltar:hover {
+    background-color: #565e64;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 500px;
+    padding: 30px;
+    background-color: #FFB7CF; 
+    border-radius: 15px;
+    box-shadow: 0 6px 12px rgba(214,51,132,0.2);
+}
+
+
+.campo-card {
+    margin-bottom: 20px;
+}
+
+.input-texto {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #F58FB5;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.input-texto:focus {
+    border-color: #d63384;
+    outline: none;
+    box-shadow: 0 0 5px rgba(214,51,132,0.4);
+}
+
+
+.btn-salvar, .btn-voltar {
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: none;
+    text-decoration: none;
+    color: #fff;
+}
+
+.btn-salvar {
+    background-color: #d63384;
+}
+
+.btn-salvar:hover {
+    background-color: #a82d69;
+}
+
+.btn-voltar {
+    background-color: #6c757d;
+}
+
+.btn-voltar:hover {
+    background-color: #565e64;
+}
+
+
+
+.alert {
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 650px) {
+    .login-card {
+        padding: 20px;
+    }
+    .botoes-form {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+}
+
+
+
+#lista_clientes {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    border: 1px solid #d8bfd8;
+    background: #fff;
+    z-index: 1000;
+    max-height: 150px;
+    overflow-y: auto;
+    border-radius: 0 0 8px 8px;
+}
+#lista_clientes div {
+    padding: 8px 10px;
+    cursor: pointer;
+}
+
+#lista_clientes div:hover {
+    background-color: #ffe4f0;
+}
+
+
+@media (max-width: 650px) {
+    .form-pedido-premium {
+        padding: 20px;
+    }
+
+    .botoes-form {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .btn-salvar, .btn-voltar {
+        width: 100%;
+        text-align: center;
+    }
+    
+}
+
